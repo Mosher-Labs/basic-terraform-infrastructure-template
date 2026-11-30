@@ -8,4 +8,6 @@ rules:
   line-length:
     ignore:
       - .github/workflows
+      # Digest-pinned image references in local hooks don't fit in 80.
+      - .pre-commit-config.yaml
       - taskfiles/infra/Taskfile.yml

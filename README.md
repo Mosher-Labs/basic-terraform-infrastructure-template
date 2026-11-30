@@ -121,7 +121,7 @@ pre-commit autoupdate
 
 | Name | Version |
 |------|---------|
-| terraform | 1.14.0 |
+| terraform | 1.17.2 |
 | null | ~> 3 |
 | random | ~> 3 |
 
